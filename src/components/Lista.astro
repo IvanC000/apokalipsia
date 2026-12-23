@@ -35,8 +35,8 @@ const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
               <p>{n.resumen}</p>
               <p class="datos">
                 <strong>{n.medio}</strong>
-                {n.idioma === "en" && <span>En inglés</span>}
-                <a href={`/${n.categoria}/`}>{CATEGORIAS[n.categoria]}</a>
+                {n.idioma === "en" && <span class="etiqueta ingles">En inglés</span>}
+                <a class={`etiqueta ${n.categoria}`} href={`/${n.categoria}/`}>{CATEGORIAS[n.categoria]}</a>
               </p>
             </article>
           </li>

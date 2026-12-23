@@ -29,13 +29,13 @@ const esPortada = Astro.url.pathname === "/";
     <meta property="og:url" content={canonica} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
-    <meta name="theme-color" content="#ff5a2b" />
+    <meta name="theme-color" content="#000000" />
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar a las noticias</a>
     <header class="cabecera">
       <div class="ancho">
-        <a class="marca" href="/" aria-label="Apokalipsia, portada">apokalips<b>ia</b></a>
+        <a class="marca" href="/" aria-label="Apokalipsia, portada">Apokalips<b>ia</b></a>
         <p>Las noticias de inteligencia artificial, en español</p>
       </div>
     </header>
@@ -44,7 +44,7 @@ const esPortada = Astro.url.pathname === "/";
         <a href="/" aria-current={esPortada ? "page" : undefined}>Todo</a>
         {
           Object.entries(CATEGORIAS).map(([clave, nombre]) => (
-            <a href={`/${clave}/`} aria-current={categoria === clave ? "page" : undefined}>{nombre}</a>
+            <a class={clave} href={`/${clave}/`} aria-current={categoria === clave ? "page" : undefined}>{nombre}</a>
           ))
         }
       </div>
