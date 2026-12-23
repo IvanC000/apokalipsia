@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+import Lista from "../components/Lista.astro";
+import { CATEGORIAS } from "../categorias";
+import { ultimasNoticias } from "../noticias";
+
+export function getStaticPaths() {
+  return Object.keys(CATEGORIAS).map((categoria) => ({ params: { categoria } }));
+}
+const { categoria } = Astro.params;
+const nombre = CATEGORIAS[categoria];
+---
+
+<Base
+  titulo={`${nombre}: noticias de IA | Apokalipsia`}
+  descripcion={`Últimas noticias de inteligencia artificial en la categoría ${nombre}, con enlace al original.`}
+  categoria={categoria}
+>
+  <h1>{nombre}</h1>
+  <Lista noticias={await ultimasNoticias(categoria)} />
+</Base>

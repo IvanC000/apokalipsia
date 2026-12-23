@@ -1,0 +1,76 @@
+---
+import { CATEGORIAS } from "../categorias";
+import type { ultimasNoticias } from "../noticias";
+
+interface Props {
+  noticias: Awaited<ReturnType<typeof ultimasNoticias>>;
+}
+const { noticias } = Astro.props;
+const zona = { timeZone: "Europe/Madrid" };
+const dia = new Intl.DateTimeFormat("es-ES", { ...zona, weekday: "long", day: "numeric", month: "long" });
+const hora = new Intl.DateTimeFormat("es-ES", { ...zona, hour: "2-digit", minute: "2-digit" });
+const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
+---
+
+<search class="buscador">
+  <label for="buscar">Buscar en estas noticias</label>
+  <input id="buscar" type="search" placeholder="Empresa, modelo o medio" autocomplete="off" />
+</search>
+<p id="resultado" class="resultado" role="status"></p>
+
+{noticias.length === 0 && <p class="resultado">Todavía no hay noticias en esta categoría.</p>}
+
+{
+  [...dias].map(([nombre, lista]) => (
+    <section class="dia">
+      <h2>{nombre}</h2>
+      <ol>
+        {lista.map((n) => (
+          <li class="noticia">
+            <time datetime={n.fecha.toISOString()}>{hora.format(n.fecha)}</time>
+            <article>
+              <h3>
+                <a href={n.url} rel="noopener">{n.titulo}</a>
+              </h3>
+              <p>{n.resumen}</p>
+              <p class="datos">
+                <strong>{n.medio}</strong>
+                {n.idioma === "en" && <span>En inglés</span>}
+                <a href={`/${n.categoria}/`}>{CATEGORIAS[n.categoria]}</a>
+              </p>
+            </article>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))
+}
+
+<script>
+  const campo = document.querySelector<HTMLInputElement>("#buscar")!;
+  const resultado = document.querySelector<HTMLElement>("#resultado")!;
+  const sinTildes = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const noticias = [...document.querySelectorAll<HTMLElement>(".noticia")].map((el) => ({
+    el,
+    texto: sinTildes(el.querySelector("article")!.textContent!),
+  }));
+
+  function filtrar() {
+    const palabras = sinTildes(campo.value).split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const { el, texto } of noticias) {
+      el.hidden = !palabras.every((p) => texto.includes(p));
+      if (!el.hidden) total++;
+    }
+    for (const seccion of document.querySelectorAll<HTMLElement>(".dia")) {
+      seccion.hidden = !seccion.querySelector(".noticia:not([hidden])");
+    }
+    resultado.textContent = !palabras.length
+      ? ""
+      : total === 0
+        ? "Ninguna noticia coincide. Prueba con otra palabra."
+        : `${total} ${total === 1 ? "noticia" : "noticias"}`;
+  }
+  campo.addEventListener("input", filtrar);
+  if (campo.value) filtrar();
+</script>

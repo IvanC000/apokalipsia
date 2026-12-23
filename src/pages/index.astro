@@ -1,0 +1,13 @@
+---
+import Base from "../layouts/Base.astro";
+import Lista from "../components/Lista.astro";
+import { ultimasNoticias } from "../noticias";
+---
+
+<Base
+  titulo="Apokalipsia: noticias de inteligencia artificial en español"
+  descripcion="Las últimas noticias sobre inteligencia artificial de medios en español e inglés, resumidas en una frase y con enlace al original."
+>
+  <h1 class="oculto">Últimas noticias de inteligencia artificial</h1>
+  <Lista noticias={await ultimasNoticias()} />
+</Base>

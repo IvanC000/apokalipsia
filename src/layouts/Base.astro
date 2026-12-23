@@ -1,0 +1,63 @@
+---
+import "@fontsource-variable/archivo/wdth.css";
+import "../estilos.css";
+import { CATEGORIAS } from "../categorias";
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+  categoria?: string;
+}
+const { titulo, descripcion, categoria } = Astro.props;
+const canonica = new URL(Astro.url.pathname, Astro.site);
+const esPortada = Astro.url.pathname === "/";
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonica} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Apokalipsia" href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="theme-color" content="#ff5a2b" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar a las noticias</a>
+    <header class="cabecera">
+      <div class="ancho">
+        <a class="marca" href="/" aria-label="Apokalipsia, portada">apokalips<b>ia</b></a>
+        <p>Las noticias de inteligencia artificial, en español</p>
+      </div>
+    </header>
+    <nav class="secciones" aria-label="Categorías">
+      <div class="ancho">
+        <a href="/" aria-current={esPortada ? "page" : undefined}>Todo</a>
+        {
+          Object.entries(CATEGORIAS).map(([clave, nombre]) => (
+            <a href={`/${clave}/`} aria-current={categoria === clave ? "page" : undefined}>{nombre}</a>
+          ))
+        }
+      </div>
+    </nav>
+    <main id="contenido" class="ancho"><slot /></main>
+    <footer class="pie">
+      <div class="ancho">
+        <p>
+          Apokalipsia enlaza a noticias publicadas por otros medios. Una IA selecciona las noticias, escribe los
+          resúmenes y traduce los titulares en inglés, así que puede haber errores: la fuente es siempre el artículo original.
+        </p>
+        <a href="/rss.xml">Seguir por RSS</a>
+      </div>
+    </footer>
+  </body>
+</html>

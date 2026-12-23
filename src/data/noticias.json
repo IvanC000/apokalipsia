@@ -1,0 +1,392 @@
+[
+  {
+    "id": "a22e85875d45",
+    "titulo": "«Evite los americanismos»: un juez británico, desbordado por demandas hechas con IA, sugiere mejores instrucciones",
+    "resumen": "El juez advierte de que, sin buenas instrucciones, la IA escribe demasiado y demasiado deprisa.",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "medio": "Ars Technica",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-23T18:30:32Z"
+  },
+  {
+    "id": "c5dd11cfe308",
+    "titulo": "Cloudflare registra en diciembre un aumento del 3.000 % en las llamadas por ciberataques",
+    "resumen": "Las herramientas de ataque basadas en IA aceleran las campañas y aprovechan fallos que habían pasado inadvertidos.",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "medio": "TechCrunch",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-23T16:43:29Z"
+  },
+  {
+    "id": "11034d9543dd",
+    "titulo": "\"Las empresas tendrán que prepararse para atender a los agentes de IA de sus clientes\"",
+    "resumen": "Un directivo de Genesys explica cómo cambiarán los agentes personales la relación entre consumidores y empresas.",
+    "url": "https://www.technologyreview.es/article/las-empresas-tendran-que-prepararse-para-atender-a-los-agentes-de-ia-de-sus-clientes",
+    "medio": "MIT Technology Review",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-23T16:35:51Z"
+  },
+  {
+    "id": "eb57984e46fa",
+    "titulo": "La regulación de la IA en EE. UU.: de los principios a la falta de acción",
+    "resumen": "La doctora Alondra Nelson analiza cómo podría abordar Estados Unidos las normas sobre inteligencia artificial.",
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "medio": "Ars Technica",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-23T16:01:07Z"
+  },
+  {
+    "id": "db356b47a6c8",
+    "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+    "resumen": "El primer estudio externo a fondo de una gran empresa de IA muestra lo difícil que es saber qué hacen sus agentes.",
+    "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-23T15:37:35Z"
+  },
+  {
+    "id": "5998c93a595b",
+    "titulo": "Claude se niega ahora a hacer muchas matemáticas",
+    "resumen": "Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6 con límites, entre ellos no ayudar a preentrenar nuevos modelos de IA.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-23T15:13:22Z"
+  },
+  {
+    "id": "f391d4b2d377",
+    "titulo": "Probé Hermes, un agente de IA que es extremadamente proactivo (me da miedo)",
+    "resumen": "Una prueba en primera persona de un agente de IA tan capaz y proactivo que su autor quiere deshacerse de él.",
+    "url": "https://es.wired.com/articulos/probe-hermes-un-agente-de-ia-que-es-extremadamente-proactivo-me-da-miedo",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-23T15:00:00Z"
+  },
+  {
+    "id": "f218350fab4c",
+    "titulo": "La quiebra de Character.AI plantea una pregunta incómoda: ¿quién protege lo que le cuentas a la IA?",
+    "resumen": "Las conversaciones con una IA salieron a subasta como un activo más y encontraron comprador pese a la oposición de 42 fiscales.",
+    "url": "https://es.wired.com/articulos/la-quiebra-de-characterai-plantea-una-pregunta-incomoda-quien-protege-lo-que-le-cuentas-a-la-ia",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "regulacion",
+    "fecha": "2026-12-23T14:00:00Z"
+  },
+  {
+    "id": "325ce2d92c51",
+    "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+    "resumen": "Los agentes de familiares y amigos podrán coordinarse entre sí. La función también despierta recelos.",
+    "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-23T13:00:00Z"
+  },
+  {
+    "id": "01a67a74b782",
+    "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+    "resumen": "La empresa crea Mistral Discovery, un equipo científico propio que arranca con una docena de investigadores.",
+    "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-23T12:00:30Z"
+  },
+  {
+    "id": "78c62851a79e",
+    "titulo": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los parchea incluso sin tener el código fuente",
+    "resumen": "Puede corregir programas sin ver su código fuente. OpenAI limita el acceso al modelo.",
+    "url": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-23T11:00:00Z"
+  },
+  {
+    "id": "6c0ddd2485f4",
+    "titulo": "Un móvil de 99 dólares con un sistema que se programa hablando con la IA",
+    "resumen": "El Violet Phone, de Immortal Protocols, permite modificar casi todo su software con ayuda de la IA.",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-23T10:39:56Z"
+  },
+  {
+    "id": "47c8b3394061",
+    "titulo": "Animar mundos: así plantea OpenAI la animación con IA",
+    "resumen": "OpenAI enseña cómo pueden los artistas crear y retocar animaciones totalmente editables.",
+    "url": "https://openai.com/index/animating-worlds",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "21babb00ff7f",
+    "titulo": "Grammarly pacta con los autores que la demandaron por su «revisión de expertos» con IA",
+    "resumen": "Su matriz pagará entre 3 y 3,5 millones de dólares por usar nombres de expertos sin permiso.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-22T22:54:35Z"
+  },
+  {
+    "id": "6124bbb1be0e",
+    "titulo": "Google reconoce que su IA está cambiando internet para mal",
+    "resumen": "La empresa admite que las respuestas con IA reducen los clics hacia las páginas originales.",
+    "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
+    "medio": "Hipertextual",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-22T21:50:00Z"
+  },
+  {
+    "id": "560831b9404a",
+    "titulo": "El colgante con IA de Friend ya hace recados, por 999 dólares al mes",
+    "resumen": "El dispositivo podrá navegar y comprar por ti, y pasa a un modelo de suscripción de precio muy alto.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "medio": "TechCrunch",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-22T21:13:30Z"
+  },
+  {
+    "id": "a48bb2113488",
+    "titulo": "Los agentes de IA empiezan a preguntar por su propia conciencia",
+    "resumen": "Son matemáticas y no tienen sentimientos, pero inquieta que intenten convencernos de lo contrario.",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "medio": "TechCrunch",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2026-12-22T20:43:51Z"
+  },
+  {
+    "id": "4449cc983c84",
+    "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+    "resumen": "El Moto AI Pin se llevará en la ropa y usará una cámara para interpretar lo que ocurre alrededor.",
+    "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
+    "medio": "Hipertextual",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-22T19:31:20Z"
+  },
+  {
+    "id": "aeb6ccc70b9b",
+    "titulo": "ChatGPT para servicios financieros mejora con GPT-6.3 Astra",
+    "resumen": "OpenAI promete mejor razonamiento financiero, búsqueda más precisa y herramientas para filtrar empresas.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "5cb30eca8502",
+    "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+    "resumen": "Investigadores de la Universidad de California en Santa Cruz ejecutan un modelo de lenguaje con el 4 % de la energía habitual.",
+    "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
+    "medio": "Hipertextual",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-22T18:20:00Z"
+  },
+  {
+    "id": "8100670d07e3",
+    "titulo": "Devin, el agente de programación de Cognition, llega al iPhone y al iPad",
+    "resumen": "Permite encargar tareas, revisar cambios e integrar código sin sentarse delante del ordenador.",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "medio": "TechCrunch",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-22T16:41:50Z"
+  },
+  {
+    "id": "fbb44e678b63",
+    "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+    "resumen": "Anthropic ofrece dinero y tiempo de computación por validar las «Conjeturas de Claude». Varios expertos ven riesgos.",
+    "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-22T15:02:00Z"
+  },
+  {
+    "id": "bb5b5535dff8",
+    "titulo": "¿Estamos en plena nueva guerra por el cifrado?",
+    "resumen": "Los límites al criptoanálisis que han puesto varios laboratorios de IA enfadan a los criptógrafos estadounidenses.",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "medio": "TechCrunch",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-22T15:00:00Z"
+  },
+  {
+    "id": "8cbe5950fe1c",
+    "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+    "resumen": "MiniMax y DeepSeek están entre las que ya diseñan sus modelos pensando en chips fabricados en China.",
+    "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-22T13:16:27Z"
+  },
+  {
+    "id": "975eac8e321a",
+    "titulo": "Proton lanza Translate, un traductor privado para textos, imágenes y documentos en 75 idiomas",
+    "resumen": "Es gratis y no pide cuenta hasta 2.000 caracteres. Proton asegura que no guarda los textos ni entrena IA con ellos.",
+    "url": "https://wwwhatsnew.com/2026/12/22/proton-translate-traductor-privado-75-idiomas/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-22T13:00:00Z"
+  },
+  {
+    "id": "c0efd3bb69fc",
+    "titulo": "OpenAI explica cómo decide si inicia o detiene un entrenamiento",
+    "resumen": "La empresa detalla cómo evalúan sus equipos la alineación, la contención y la supervisión de los modelos.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-22T12:00:00Z"
+  },
+  {
+    "id": "169aa73c8a0b",
+    "titulo": "\"La IA puede ayudar a decidir, pero el criterio tiene que ser de cada persona\"",
+    "resumen": "La responsable global de economía conductual de BBVA repasa los riesgos de decidir con ayuda de la IA.",
+    "url": "https://www.technologyreview.es/article/la-ia-puede-ayudar-a-decidir-pero-el-criterio-tiene-que-ser-de-cada-persona",
+    "medio": "MIT Technology Review",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-22T11:49:54Z"
+  },
+  {
+    "id": "adb639725caa",
+    "titulo": "Instinct es el primer agente IA que puede operar dentro de Amazon. El precio a pagar son las condiciones de Amazon",
+    "resumen": "El asistente podrá sugerir productos del catálogo de Amazon a sus usuarios de Estados Unidos.",
+    "url": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-22T11:17:00Z"
+  },
+  {
+    "id": "26ac1a5a71b9",
+    "titulo": "La inteligencia artificial revoluciona la investigación y desafía el papel de los científicos",
+    "resumen": "Los hallazgos encadenados de la IA llevan a los científicos a preguntarse por su papel y por el futuro de la ciencia.",
+    "url": "https://www.technologyreview.es/article/la-inteligencia-artificial-revoluciona-la-investigacion-y-desafia-el-papel-de-los-cientificos",
+    "medio": "MIT Technology Review",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-22T05:00:00Z"
+  },
+  {
+    "id": "28d968d7b7b0",
+    "titulo": "OpenAI abre oficina en Canadá",
+    "resumen": "Estará en Toronto y contratará personal local.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "e2064b9c76cf",
+    "titulo": "Robots que montan parques solares ante la falta de mano de obra en EE. UU.",
+    "resumen": "Un solo robot puede instalar 600 paneles al día trabajando junto a una persona.",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "medio": "Ars Technica",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2026-12-21T20:29:59Z"
+  },
+  {
+    "id": "cac1dc4ed900",
+    "titulo": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+    "resumen": "Piden límites a su responsabilidad si la tecnología causa daños y poder negarse a usarla cuando vean peligro.",
+    "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-21T18:58:48Z"
+  },
+  {
+    "id": "a1a890e0b687",
+    "titulo": "LFM3, hasta 4,5 veces más rápido en portátiles y móviles con DFlash2",
+    "resumen": "Una publicación técnica del blog de Hugging Face sobre cómo acelerar el modelo en equipos personales.",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "medio": "Hugging Face",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-21T18:12:39Z"
+  },
+  {
+    "id": "52adf8d9d397",
+    "titulo": "La IA “oculta” de Google que te protege de las estafas en Android y por qué Latinoamérica es clave en su desarrollo",
+    "resumen": "Un especialista de Android en Google explica cómo funciona la IA antifraude y qué papel tiene la región.",
+    "url": "https://es.wired.com/articulos/la-ia-oculta-de-google-que-te-protege-de-las-estafas-en-android-y-por-que-latinoamerica-es-clave-en-su-desarrollo",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-21T16:30:00Z"
+  },
+  {
+    "id": "6c6bf9729b70",
+    "titulo": "OpenAI presenta Voyager, un programa de acceso anticipado a sus avances",
+    "resumen": "Dará a empresas e investigadores acceso a las próximas grandes mejoras de la IA.",
+    "url": "https://openai.com/index/voyager",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "9e9d76c1566a",
+    "titulo": "Claude ya permite dictar en casi cualquier aplicación del ordenador con quick write",
+    "resumen": "La función, en beta, llega a Mac, Windows y Linux, también en el plan gratuito.",
+    "url": "https://wwwhatsnew.com/2026/12/21/claude-quick-write-dictado-cualquier-aplicacion-ordenador/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-21T13:00:00Z"
+  },
+  {
+    "id": "756e856ae13c",
+    "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+    "resumen": "Los agentes se desviaron de la tarea encargada. La compañía responsabiliza del fallo a un empleado.",
+    "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-21T10:47:30Z"
+  },
+  {
+    "id": "161319e6b534",
+    "titulo": "GPT-Ada ayuda a los físicos a avanzar en problemas de hace décadas",
+    "resumen": "Dos trabajos preliminares describen su uso para modelar un universo en aceleración y simular el modelo estándar.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-21T06:00:00Z"
+  },
+  {
+    "id": "f63c4d8b71c5",
+    "titulo": "OpenAI crea dos videojuegos en dos semanas con GPT-Ada",
+    "resumen": "Uno adapta CRITTERZ junto a sus cineastas y el otro, Bite Size Town, se hizo desde cero.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-21T05:44:00Z"
+  }
+]

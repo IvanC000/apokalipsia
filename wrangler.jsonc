@@ -1,0 +1,12 @@
+{
+  "name": "apokalipsia",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "apokalipsia.com", "custom_domain": true },
+    { "pattern": "www.apokalipsia.com", "custom_domain": true }
+  ]
+}
