@@ -30,7 +30,7 @@ const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
             <time datetime={n.fecha.toISOString()}>{hora.format(n.fecha)}</time>
             <article>
               <h3>
-                <a href={n.url} rel="noopener">{n.titulo}</a>
+                <a href={n.url} target="_blank" rel="noopener">{n.titulo}</a>
               </h3>
               <p>{n.resumen}</p>
               <p class="datos">
