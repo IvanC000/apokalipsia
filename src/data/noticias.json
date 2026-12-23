@@ -120,6 +120,16 @@
     "fecha": "2026-12-23T10:39:56Z"
   },
   {
+    "id": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
+    "titulo": "¿Quién quiere tantos datos personales? La oleada de ciberataques provoca peligros aún desconocidos: “Vienen unos años de salvaje Oeste”",
+    "resumen": "La combinación de sistemas antiguos y ofensivas asistidas por IA plantea un desafío global de ciberseguridad con consecuencias todavía inciertas.",
+    "url": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-23T04:30:01.000Z"
+  },
+  {
     "id": "47c8b3394061",
     "titulo": "Animar mundos: así plantea OpenAI la animación con IA",
     "resumen": "OpenAI enseña cómo pueden los artistas crear y retocar animaciones totalmente editables.",
@@ -170,6 +180,16 @@
     "fecha": "2026-12-22T20:43:51Z"
   },
   {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "titulo": "Los matemáticos desafían a OpenAI a mostrar sus pruebas",
+    "resumen": "Matemáticos cuestionan que OpenAI y Anthropic hayan resuelto grandes problemas sin publicar el razonamiento ni anunciarlos adecuadamente.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-22T19:43:10.000Z"
+  },
+  {
     "id": "4449cc983c84",
     "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
     "resumen": "El Moto AI Pin se llevará en la ropa y usará una cámara para interpretar lo que ocurre alrededor.",
@@ -198,6 +218,16 @@
     "idioma": "es",
     "categoria": "investigacion",
     "fecha": "2026-12-22T18:20:00Z"
+  },
+  {
+    "id": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+    "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
+    "resumen": "El autor destaca la velocidad y el razonamiento de Claude Opus 5.5, frente a la verborrea de Opus 4.8.",
+    "url": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "modelos",
+    "fecha": "2026-12-22T17:45:14.000Z"
   },
   {
     "id": "8100670d07e3",
