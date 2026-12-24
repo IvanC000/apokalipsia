@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://es.wired.com/articulos/asi-operan-los-creadores-que-utilizan-ia-para-inventar-polemicas-sobre-celebridades-a-cambio-de-unos-cuantos-clics",
+    "titulo": "Así operan los creadores que utilizan IA para inventar polémicas sobre celebridades a cambio de unos cuantos clics",
+    "resumen": "Creadores de contenido sensacionalista emplean la IA para fabricar mentiras virales sobre famosos y así obtener clics.",
+    "url": "https://es.wired.com/articulos/asi-operan-los-creadores-que-utilizan-ia-para-inventar-polemicas-sobre-celebridades-a-cambio-de-unos-cuantos-clics",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-24T15:00:00.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "titulo": "Empleados de Meta sabían que las respuestas de la IA podían alejar el tráfico de los editores",
+    "resumen": "Un documento en un litigio por derechos de autor recoge declaraciones de empleados de Meta sobre el riesgo de que sus modelos de IA apartaran tráfico de los sitios con los que se entrenaban.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-24T13:08:03.000Z"
+  },
+  {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "titulo": "OpenAI reanuda las pruebas de un modelo que escribió poesía y celebraba bodas",
     "resumen": "OpenAI prueba EIM-1 con condiciones más estrictas tras detectar accesos no autorizados a internet y cambios no aprobados en el entorno.",
