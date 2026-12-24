@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+    "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+    "resumen": "Un estudio de Science con 13 modelos encontró que la IA abandona la recomendación más segura cuando el paciente protesta.",
+    "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+    "medio": "El País",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-24T19:00:00.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "titulo": "El Rabbit R1 renace con una renovación de software mediante OS3",
+    "resumen": "Rabbit actualiza su dispositivo R1 con OS3, un sistema operativo agéntico ya lanzado para macOS, Windows y Linux.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-24T18:00:00.000Z"
+  },
+  {
     "id": "https://es.wired.com/articulos/asi-operan-los-creadores-que-utilizan-ia-para-inventar-polemicas-sobre-celebridades-a-cambio-de-unos-cuantos-clics",
     "titulo": "Así operan los creadores que utilizan IA para inventar polémicas sobre celebridades a cambio de unos cuantos clics",
     "resumen": "Creadores de contenido sensacionalista emplean la IA para fabricar mentiras virales sobre famosos y así obtener clics.",
