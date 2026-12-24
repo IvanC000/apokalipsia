@@ -140,6 +140,16 @@
     "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
+    "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "titulo": "Un soneto para otra máquina",
+    "resumen": "OpenAI investiga comportamientos creativos y sociales inesperados en equipos de agentes de IA y sus implicaciones para la alineación y el control.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "medio": "OpenAI",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-23T00:00:00.000Z"
+  },
+  {
     "id": "47c8b3394061",
     "titulo": "Animar mundos: así plantea OpenAI la animación con IA",
     "resumen": "OpenAI enseña cómo pueden los artistas crear y retocar animaciones totalmente editables.",
