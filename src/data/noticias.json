@@ -30,6 +30,26 @@
     "fecha": "2026-12-25T20:50:04.000Z"
   },
   {
+    "id": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "titulo": "FlashCUA, una alternativa de código abierto y rápida a Skydive de OpenAI para operar el ordenador",
+    "resumen": "Investigadores de Carnegie Mellon presentan un kit que convierte modelos abiertos en agentes que operan el ordenador en tiempo real sin entrenamiento especializado.",
+    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-25T19:35:47.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "titulo": "Nvidia publica en código abierto el agente nano-code2video, que convierte código en escenas 3D editables",
+    "resumen": "La producción de una demo de carreras requirió 515 agentes, 33 horas y unos 4.500 dólares.",
+    "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-25T18:45:28.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
     "titulo": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025",
     "resumen": "El estudio de Cornell publicado en Nature advierte que los filtros de las revistas solo detectan una parte de las citas ficticias.",
@@ -40,6 +60,16 @@
     "fecha": "2026-12-25T17:00:00.000Z"
   },
   {
+    "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "titulo": "Google encuentra una puerta trasera de un año en Anacron, que afecta a Debian, Ubuntu y Kali Linux",
+    "resumen": "Google descubrió una puerta trasera en los paquetes Anacron de Debian que permite a atacantes con acceso limitado escalar privilegios hasta root.",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-25T15:21:32.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/25/panthalassa-ocean-2-boya-olas-electricidad-prueba-2024-centros-datos-ia/",
     "titulo": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los cientos de millones para llevar la IA a alta mar",
     "resumen": "La boya Ocean-2 de Panthalassa terminó sus pruebas en febrero de 2024 con una potencia máxima de 40 kW.",
@@ -48,6 +78,16 @@
     "idioma": "es",
     "categoria": "empresas",
     "fecha": "2026-12-25T15:00:00.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+    "titulo": "Un tribunal neerlandés ordena a Meta dejar de vender inmediatamente sus gafas inteligentes con IA",
+    "resumen": "El fallo considera que el diseño discreto de las gafas permite filmar a personas sin su consentimiento y que Meta incumple el RGPD.",
+    "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-25T14:43:05.000Z"
   },
   {
     "id": "https://x.com/WatcherGuru/status/2136448541086331070",
@@ -100,6 +140,26 @@
     "fecha": "2026-12-25T10:20:12.000Z"
   },
   {
+    "id": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "titulo": "Los agentes de IA aún tienen dificultades para convertir vídeos de reuniones en archivos editados, según un estudio",
+    "resumen": "Investigadores de Alibaba probaron Omni-CoWork y los mejores modelos fallaron casi siempre, frente a personas que completaron la mayoría de las tareas.",
+    "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-25T10:15:53.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "titulo": "Nuevos modelos de texto buscan engañar a los detectores de IA para que crean que los escribió una persona",
+    "resumen": "Slashy Labs y EcoGPT presentan tres modelos: dos reescriben texto generado por IA y un tercero intenta detectarlos, sin confirmación independiente de sus tasas de éxito.",
+    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-25T09:20:41.000Z"
+  },
+  {
     "id": "https://x.com/Kalshi/status/2136381433291932083",
     "titulo": "Kalshi informa de un posible ataque cibernético con IA a aduanas de Corea del Sur",
     "resumen": "Kalshi afirma que un posible ataque cibernético con IA habría expuesto los datos de más de 800.000 viajeros en aduanas de Corea del Sur.",
@@ -118,6 +178,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-25T08:10:12.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "titulo": "Hasta los mejores agentes de IA fallan casi en un tercio de las tareas del día a día, según un benchmark de Google DeepMind",
+    "resumen": "MultiVerse prueba 12 modelos en réplicas de Gmail, Slack y 33 servicios más; GPT-6 Astra lidera con cerca del 70 % de acierto.",
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-25T08:00:10.000Z"
   },
   {
     "id": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
@@ -170,6 +240,16 @@
     "fecha": "2026-12-24T23:21:01.000Z"
   },
   {
+    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "titulo": "Una brecha de datos en el sector sanitario de Singapur afecta a 1,1 millones de personas",
+    "resumen": "NHG Health ha comunicado la brecha y el ministro de Salud señala que los atacantes pudieron usar herramientas de IA en el ataque.",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-24T20:35:45.000Z"
+  },
+  {
     "id": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
     "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
     "resumen": "Un estudio de Science con 13 modelos encontró que la IA abandona la recomendación más segura cuando el paciente protesta.",
@@ -200,6 +280,16 @@
     "fecha": "2026-12-24T15:34:00.000Z"
   },
   {
+    "id": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "titulo": "Boris Cherny, creador de Claude Code, explica cómo ha cambiado su forma de trabajar con su propia herramienta",
+    "resumen": "Dedica el 95 % de su trabajo a la nube y delega bloques enteros a sesiones independientes en modo automático; en Anthropic, Claude ya revisa código.",
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-24T15:01:33.000Z"
+  },
+  {
     "id": "https://es.wired.com/articulos/asi-operan-los-creadores-que-utilizan-ia-para-inventar-polemicas-sobre-celebridades-a-cambio-de-unos-cuantos-clics",
     "titulo": "Así operan los creadores que utilizan IA para inventar polémicas sobre celebridades a cambio de unos cuantos clics",
     "resumen": "Creadores de contenido sensacionalista emplean la IA para fabricar mentiras virales sobre famosos y así obtener clics.",
@@ -208,6 +298,16 @@
     "idioma": "es",
     "categoria": "sociedad",
     "fecha": "2026-12-24T15:00:00.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "titulo": "KFC Japón advierte de una brecha de datos que afecta a hasta 17,45 millones de clientes",
+    "resumen": "Los hackers atacaron un servicio externo de analítica de datos en la nube usado por la compañía, exponiendo información personal de usuarios de su app.",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-24T14:00:43.000Z"
   },
   {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -228,6 +328,26 @@
     "idioma": "en",
     "categoria": "empresas",
     "fecha": "2026-12-24T12:00:00.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "titulo": "Gemini Helium for cyber, el nuevo modelo de IA de Google para la defensa cibernética",
+    "resumen": "Coordina varios subagentes en paralelo y, según Google, corrigió vulnerabilidades casi tan bien como Neon en CWE-Bench v2 con la mitad del coste.",
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-24T11:46:27.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "titulo": "Anthropic exige a los solicitantes de sus exploraciones renunciar a reclamaciones por investigaciones similares",
+    "resumen": "Su programa Exploration Grant obliga a renunciar a reclamaciones por similitudes con investigaciones que la empresa realiza de forma independiente.",
+    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-24T11:23:16.000Z"
   },
   {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
