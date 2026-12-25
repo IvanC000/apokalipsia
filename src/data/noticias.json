@@ -638,5 +638,15 @@
     "idioma": "en",
     "categoria": "herramientas",
     "fecha": "2026-12-21T05:44:00Z"
+  },
+  {
+    "id": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+    "titulo": "Cómo sacar el máximo partido a Opus 5.6",
+    "resumen": "La guía de Anthropic explica cómo asignarle trabajos más complejos, trabajar con dibujos y capturas, y controlar ejecuciones prolongadas.",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+    "medio": "claude.dev Blog",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-21T00:00:00.000Z"
   }
 ]
