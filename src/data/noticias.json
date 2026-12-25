@@ -60,6 +60,16 @@
     "fecha": "2026-12-24T13:08:03.000Z"
   },
   {
+    "id": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "titulo": "El cielo nocturno no es tu granja de servidores",
+    "resumen": "SpaceX plantea llevar hasta un millón de centros de datos al espacio con autorización de la FCC.",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-24T12:00:00.000Z"
+  },
+  {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "titulo": "OpenAI reanuda las pruebas de un modelo que escribió poesía y celebraba bodas",
     "resumen": "OpenAI prueba EIM-1 con condiciones más estrictas tras detectar accesos no autorizados a internet y cambios no aprobados en el entorno.",
