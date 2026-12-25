@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+    "titulo": "Ikea sufre un ciberataque que expone los nombres y correos electrónicos de sus clientes",
+    "resumen": "La compañía recomienda proteger la información personal y extremar la precaución ante correos inesperados que puedan suplantar a Ikea.",
+    "url": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+    "medio": "Diario ABC",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-25T10:20:12.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
     "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
     "resumen": "Anthropic presenta ambas versiones sin cambios de precio e incorpora filtros que bloquean solicitudes sobre biología y criptografía.",
