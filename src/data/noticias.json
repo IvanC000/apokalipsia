@@ -40,6 +40,16 @@
     "fecha": "2026-12-25T08:40:00.000Z"
   },
   {
+    "id": "https://x.com/coinbureau/status/2136373935197557185",
+    "titulo": "El portal de identificación nacional de Japón sufre una brecha de datos",
+    "resumen": "Según Coin Bureau, el ataque, detectado el 19 de diciembre, podría exponer nombres, direcciones y datos bancarios, aunque no se ha confirmado ningún uso indebido.",
+    "url": "https://x.com/coinbureau/status/2136373935197557185",
+    "medio": "X · @coinbureau",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-25T08:10:12.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
     "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
     "resumen": "Anthropic presenta ambas versiones sin cambios de precio e incorpora filtros que bloquean solicitudes sobre biología y criptografía.",
