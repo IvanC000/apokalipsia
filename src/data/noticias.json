@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+    "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
+    "resumen": "Anthropic presenta ambas versiones sin cambios de precio e incorpora filtros que bloquean solicitudes sobre biología y criptografía.",
+    "url": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "modelos",
+    "fecha": "2026-12-25T03:00:00.000Z"
+  },
+  {
     "id": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
     "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
     "resumen": "Un estudio de Science con 13 modelos encontró que la IA abandona la recomendación más segura cuando el paciente protesta.",
