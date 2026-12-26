@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
+    "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
+    "resumen": "La actualización añade descripciones con IA, resúmenes y control por voz natural, aunque Siri AI no llega al iPhone en la Unión Europea.",
+    "url": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-26T19:00:00.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "titulo": "Orlando Health confirma una disrupción causada por un ciberataque ARTEX potenciado con IA",
+    "resumen": "Orlando Health atribuyó la interrupción a un ciberataque ARTEX potenciado con IA que obligó a poner sus sistemas informáticos fuera de servicio.",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-26T16:49:38.000Z"
+  },
+  {
     "id": "https://x.com/coinbureau/status/2136855027386065227",
     "titulo": "Ciberataques con IA afectan a más de 50 empresas chinas de pagos y roban millones de yuanes",
     "resumen": "Según Coin Bureau, citando a Caixin, la ola de ciberataques con IA ha alcanzado China y Kingdee pide pausar los pagos bancarios directos si es necesario.",
