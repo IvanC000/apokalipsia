@@ -1,7 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import Lista from "../components/Lista.astro";
-import { ultimasNoticias } from "../noticias";
+import Videos from "../components/Videos.astro";
+import { ultimasNoticias, ultimosVideos } from "../noticias";
+
+const videos = (await ultimosVideos()).slice(0, 3);
 ---
 
 <Base
@@ -9,5 +12,14 @@ import { ultimasNoticias } from "../noticias";
   descripcion="Las últimas noticias sobre inteligencia artificial de medios en español e inglés, resumidas en una frase y con enlace al original."
 >
   <h1 class="oculto">Últimas noticias de inteligencia artificial</h1>
+  {videos.length > 0 && (
+    <section class="franja" aria-labelledby="titulo-videos">
+      <header>
+        <h2 id="titulo-videos">Vídeos</h2>
+        <a href="/videos/">Ver todos</a>
+      </header>
+      <Videos videos={videos} nivel="h3" />
+    </section>
+  )}
   <Lista noticias={await ultimasNoticias()} />
 </Base>

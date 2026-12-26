@@ -42,6 +42,7 @@ const esPortada = Astro.url.pathname === "/";
     <nav class="secciones" aria-label="Categorías">
       <div class="ancho">
         <a href="/" aria-current={esPortada ? "page" : undefined}>Todo</a>
+        <a href="/videos/" aria-current={Astro.url.pathname.startsWith("/videos") ? "page" : undefined}>Vídeos</a>
         {
           Object.entries(CATEGORIAS).map(([clave, nombre]) => (
             <a class={clave} href={`/${clave}/`} aria-current={categoria === clave ? "page" : undefined}>{nombre}</a>

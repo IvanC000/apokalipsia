@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import Videos from "../components/Videos.astro";
+import { CANAL, ultimosVideos } from "../noticias";
+---
+
+<Base
+  titulo="Vídeos sobre inteligencia artificial | Apokalipsia"
+  descripcion="Los vídeos del canal de YouTube de Apokalipsia sobre inteligencia artificial y tecnología."
+>
+  <h1>Vídeos</h1>
+  <Videos videos={await ultimosVideos()} />
+  <p class="canal"><a href={CANAL} target="_blank" rel="noopener">Suscribirse al canal de YouTube</a></p>
+</Base>

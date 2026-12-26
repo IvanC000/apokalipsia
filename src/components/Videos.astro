@@ -1,0 +1,66 @@
+---
+import type { ultimosVideos } from "../noticias";
+
+interface Props {
+  videos: Awaited<ReturnType<typeof ultimosVideos>>;
+  nivel?: "h2" | "h3";
+}
+const { videos, nivel: Titulo = "h2" } = Astro.props;
+const dia = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", day: "numeric", month: "long", year: "numeric" });
+const miniatura = (id: string, tipo: string) => `https://i.ytimg.com/vi/${id}/${tipo}.jpg`;
+---
+
+<ul class="videos" role="list">
+  {videos.map((v) => (
+    <li>
+      <a href={v.url} target="_blank" rel="noopener" data-video={v.id} data-corto={v.url.includes("/shorts/")}>
+        <span class="miniatura">
+          <img
+            src={miniatura(v.id, "mqdefault")}
+            srcset={`${miniatura(v.id, "mqdefault")} 320w, ${miniatura(v.id, "hq720")} 1280w`}
+            sizes="(max-width: 40rem) 78vw, 20rem"
+            onerror="this.removeAttribute('srcset')"
+            width="320"
+            height="180"
+            loading="lazy"
+            alt=""
+          />
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+        </span>
+        <Titulo>{v.titulo}</Titulo>
+      </a>
+      <time datetime={v.fecha.toISOString()}>{dia.format(v.fecha)}</time>
+    </li>
+  ))}
+</ul>
+
+<dialog id="reproductor" aria-label="Vídeo">
+  <form method="dialog"><button>Cerrar</button></form>
+  <div class="pantalla"></div>
+</dialog>
+
+<script>
+  const reproductor = document.querySelector<HTMLDialogElement>("#reproductor")!;
+  const pantalla = reproductor.querySelector<HTMLElement>(".pantalla")!;
+
+  // El vídeo de YouTube solo se carga al pulsar. Sin JavaScript, el enlace abre YouTube en otra pestaña.
+  for (const enlace of document.querySelectorAll<HTMLAnchorElement>("[data-video]")) {
+    enlace.addEventListener("click", (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      const marco = document.createElement("iframe");
+      marco.src = `https://www.youtube-nocookie.com/embed/${enlace.dataset.video}?autoplay=1&rel=0`;
+      marco.title = enlace.textContent!.trim();
+      marco.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+      marco.allowFullscreen = true;
+      marco.referrerPolicy = "strict-origin-when-cross-origin";
+      reproductor.classList.toggle("corto", enlace.dataset.corto === "true");
+      pantalla.replaceChildren(marco);
+      reproductor.showModal();
+    });
+  }
+  reproductor.addEventListener("close", () => pantalla.replaceChildren());
+  reproductor.addEventListener("click", (e) => {
+    if (e.target === reproductor) reproductor.close();
+  });
+</script>

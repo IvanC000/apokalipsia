@@ -17,4 +17,14 @@ const noticias = defineCollection({
   }),
 });
 
-export const collections = { noticias };
+const videos = defineCollection({
+  loader: file("src/data/videos.json"),
+  schema: z.object({
+    id: z.string().regex(/^[\w-]{11}$/),
+    titulo: z.string().min(1),
+    url: z.string().startsWith("https://www.youtube.com/"),
+    fecha: z.coerce.date(),
+  }),
+});
+
+export const collections = { noticias, videos };
