@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "titulo": "Investigadores prueban agentes de IA que clonan software de código abierto sin acceso al código fuente",
+    "resumen": "En ProgramBench Pro, once modelos tuvieron ocho horas para recrear 37 aplicaciones; Claude Sonnet 5.5 cubrió el 69 % de los casos.",
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-26T08:12:33.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "titulo": "Investigadores eliminan el 97 % de las neuronas del modelo Qwen de Alibaba y descubren que su núcleo de razonamiento sigue intacto",
+    "resumen": "Cale aisló unos 3.000 millones de parámetros de un modelo de 35.000 millones, que aún resolvía lógica y usaba herramientas.",
+    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-26T08:00:06.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
     "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
     "resumen": "Roze AI usa sensores e IA para ofrecer un índice de riesgo de incendios, aunque no publica datos sobre su acierto.",
