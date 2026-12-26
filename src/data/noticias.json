@@ -90,6 +90,16 @@
     "fecha": "2026-12-25T14:43:05.000Z"
   },
   {
+    "id": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+    "titulo": "OpenAI explica cómo tus datos personales influyen en lo que ChatGPT encuentra en la web",
+    "resumen": "La ubicación, los mensajes anteriores y las búsquedas en otros motores pueden condicionar las fuentes y respuestas aunque se desactive la memoria.",
+    "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-25T14:32:20.000Z"
+  },
+  {
     "id": "https://x.com/WatcherGuru/status/2136448541086331070",
     "titulo": "Coinbase confirma que un fallo ya corregido permitió robar 80 millones de dólares en efectivo corporativo",
     "resumen": "Según Watcher Guru, Coinbase confirma que un fallo ya corregido permitió robar 80 millones de dólares en efectivo corporativo.",
@@ -318,6 +328,16 @@
     "idioma": "en",
     "categoria": "empresas",
     "fecha": "2026-12-24T13:08:03.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "titulo": "PaperCut NG y MF sufren ataques de día cero asistidos por IA",
+    "resumen": "Hackers están usando herramientas de IA para explotar cadenas de vulnerabilidades en servidores NG y MF expuestos a internet.",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-24T13:02:50.000Z"
   },
   {
     "id": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
