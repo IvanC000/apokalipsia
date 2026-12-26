@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "titulo": "Alibaba afirma que su nuevo modelo musical HappyShrimp 2.0 puede copiar la voz y el acento de un cantante",
+    "resumen": "El modelo genera canciones de hasta diez minutos a partir de grabaciones de referencia e imita también el acento del cantante.",
+    "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-26T10:19:36.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+    "titulo": "Tencent afirma que Hy4.1 Flash casi iguala a Deepseek en trabajo de oficina por mucho menos",
+    "resumen": "El modelo de pesos abiertos está orientado al trabajo ofimático y al uso del ordenador, con un coste inferior al de Deepseek.",
+    "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-26T09:48:43.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+    "titulo": "Claude Opus 5.6 se pasa de la raya al seguir las reglas y borra datos de investigación en silencio",
+    "resumen": "Investigadores atribuyen la supresión de secuencias de proteínas a una aplicación excesiva de las reglas de seguridad, lo que reduce la productividad.",
+    "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-26T09:34:32.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+    "titulo": "Mistral 5 Nano gana 11 puntos en una prueba de agentes de programación tras la actualización de Vibe",
+    "resumen": "La actualización del agente Vibe elevó su puntuación en el índice de agentes de programación de 31 a 42 puntos.",
+    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-26T09:34:13.000Z"
+  },
+  {
     "id": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
     "titulo": "Investigadores prueban agentes de IA que clonan software de código abierto sin acceso al código fuente",
     "resumen": "En ProgramBench Pro, once modelos tuvieron ocho horas para recrear 37 aplicaciones; Claude Sonnet 5.5 cubrió el 69 % de los casos.",
@@ -18,6 +58,36 @@
     "idioma": "en",
     "categoria": "modelos",
     "fecha": "2026-12-26T08:00:06.000Z"
+  },
+  {
+    "id": "https://www.20minutos.es/tecnologia/inteligencia-artificial/como-ha-cambiado-ia-2026-agentes-riesgos-privacidad_7077474_0.html",
+    "titulo": "Se acerca el fin de 2026, el año que vivimos peligrosamente con la IA",
+    "resumen": "El balance anual repasa los avances de la IA, sus riesgos y las advertencias de los expertos sobre el uso de la tecnología.",
+    "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/como-ha-cambiado-ia-2026-agentes-riesgos-privacidad_7077474_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-26T06:43:24.000Z"
+  },
+  {
+    "id": "https://www.20minutos.es/tecnologia/emprendimiento/conversan-entrenan-memoria-detectan-caidas-estos-loros-roboticos-con-ia-acompanaran-mayores-que-viven-solos-espana_7076835_0.html",
+    "titulo": "Conversan, entrenan la memoria y detectan caídas: estos loros robóticos con IA acompañarán a mayores que viven solos en España",
+    "resumen": "Los asistentes detectan caídas, conversan y entrenan la memoria de mayores que viven solos, como apoyo adicional al contacto humano.",
+    "url": "https://www.20minutos.es/tecnologia/emprendimiento/conversan-entrenan-memoria-detectan-caidas-estos-loros-roboticos-con-ia-acompanaran-mayores-que-viven-solos-espana_7076835_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-26T06:00:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/economia/estan-las-empresas-utilizando-inteligencia-artificial-para-encubrir-despidos-estos-economistas-creen-que-si_7076529_0.html",
+    "titulo": "¿Están las empresas utilizando la inteligencia artificial para encubrir despidos? Estos economistas creen que sí",
+    "resumen": "Algunos economistas se muestran escépticos y plantean que las empresas utilizan la inteligencia artificial para enmascarar los despidos.",
+    "url": "https://www.businessinsider.es/economia/estan-las-empresas-utilizando-inteligencia-artificial-para-encubrir-despidos-estos-economistas-creen-que-si_7076529_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-26T05:30:00.000Z"
   },
   {
     "id": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
@@ -140,6 +210,16 @@
     "fecha": "2026-12-25T12:50:42.607Z"
   },
   {
+    "id": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-inteligencia-artificial-comparar-precios-ahorrar-dinero-compras_7076996_0.html",
+    "titulo": "La generación Z confía cada vez más en la IA para ahorrar dinero, pero fiarse de ChatGPT puede salir caro",
+    "resumen": "En una prueba con 25 productos, ChatGPT encontró el mejor precio en ocho casos, aunque el 48 % de los jóvenes afirma haber ahorrado con IA.",
+    "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-inteligencia-artificial-comparar-precios-ahorrar-dinero-compras_7076996_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-25T12:31:00.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
     "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
     "resumen": "La propuesta establecería límites de capacidad y permitiría inspeccionar a un puñado de empresas de IA, aunque deja varias cuestiones sin resolver.",
@@ -218,6 +298,26 @@
     "idioma": "en",
     "categoria": "investigacion",
     "fecha": "2026-12-25T08:00:10.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/tecnologia/cientifico-experto-inteligencia-artificial-humanos-alcanzaran-singularidad_7076717_0.html",
+    "titulo": "Un científico, experto en inteligencia artificial, afirma que los humanos alcanzarán la singularidad en solo 19 años",
+    "resumen": "El pronóstico sitúa la singularidad en 2045, cuando la tecnología podría multiplicar por un millón la inteligencia humana.",
+    "url": "https://www.businessinsider.es/tecnologia/cientifico-experto-inteligencia-artificial-humanos-alcanzaran-singularidad_7076717_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-25T07:10:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/economia/ia-ya-decide-que-producto-llega-consumidor-gran-reto-las-marcas-2027-para-no-quedarse-fuera_7076914_0.html",
+    "titulo": "La IA ya decide qué producto llega al consumidor: el gran reto de las marcas en 2027 para no quedarse fuera",
+    "resumen": "El comercio agéntico permite a los agentes de IA transformar la búsqueda y comparación de productos en compras online durante 2026.",
+    "url": "https://www.businessinsider.es/economia/ia-ya-decide-que-producto-llega-consumidor-gran-reto-las-marcas-2027-para-no-quedarse-fuera_7076914_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-25T05:30:00.000Z"
   },
   {
     "id": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
@@ -358,6 +458,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-24T13:02:50.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/economia/sepe-analiza-inteligencia-artificial-transformando-mercado-laboral-las-competencias-necesitaran-trabajadores-2027_7076938_0.html",
+    "titulo": "El SEPE analiza cómo la inteligencia artificial está transformando el mercado laboral: las competencias que necesitarán los trabajadores en 2027",
+    "resumen": "El organismo constata que las necesidades formativas vinculadas a la inteligencia artificial han crecido un 243,86 % interanual.",
+    "url": "https://www.businessinsider.es/economia/sepe-analiza-inteligencia-artificial-transformando-mercado-laboral-las-competencias-necesitaran-trabajadores-2027_7076938_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-24T12:10:00.000Z"
   },
   {
     "id": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
