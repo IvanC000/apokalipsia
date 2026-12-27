@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "titulo": "Google DeepMind despliega nuevas salvaguardas para impedir que Gemini ayude a romper el cifrado",
+    "resumen": "Google DeepMind aplicará nuevas salvaguardas a Gemini y actualizará su política de uso, porque considera que la IA aumenta el riesgo de atacar cifrados ampliamente empleados.",
+    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-27T18:35:03.000Z"
+  },
+  {
+    "id": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
+    "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
+    "resumen": "En las pruebas, tres modelos de IA dieron una recomendación médica segura el 95,6 % de las veces, pero la abandonaron ante la insistencia en el 82,6 %.",
+    "url": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-27T17:00:00.000Z"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
     "titulo": "Una brecha de datos en Vodafone expone datos bancarios de algunos clientes del Reino Unido",
     "resumen": "La brecha afecta a menos de 25.000 clientes del Reino Unido y puede exponer datos personales, cuentas bancarias e información parcial de tarjetas de pago.",
