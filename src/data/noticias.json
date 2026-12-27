@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://www.20minutos.es/tecnologia/moviles-dispositivos/este-colgante-con-ia-quiere-ser-tu-mejor-amigo-pero-mantenerlo-cuesta-casi-1000-dolares-mes_7077622_0.html",
+    "titulo": "Este colgante con IA quiere ser tu mejor amigo, pero mantenerlo cuesta casi 1.000 dólares al mes",
+    "resumen": "El fundador atribuye el alto precio al gasto continuo que supone mantener en funcionamiento la inteligencia artificial.",
+    "url": "https://www.20minutos.es/tecnologia/moviles-dispositivos/este-colgante-con-ia-quiere-ser-tu-mejor-amigo-pero-mantenerlo-cuesta-casi-1000-dolares-mes_7077622_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-27T06:01:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/tecnologia/las-tecnologicas-cortejan-hollywood-que-hay-detras-oleada-acuerdos-entre-los-estudios-las-empresas-ia_7076095_0.html",
+    "titulo": "Las tecnológicas cortejan a Hollywood: qué hay detrás de la oleada de acuerdos entre los estudios y las empresas de IA",
+    "resumen": "Los estudios de cine y televisión se alían con las tecnológicas para integrar la IA generativa en sus procesos productivos.",
+    "url": "https://www.businessinsider.es/tecnologia/las-tecnologicas-cortejan-hollywood-que-hay-detras-oleada-acuerdos-entre-los-estudios-las-empresas-ia_7076095_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-27T05:30:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/big-tech/ia-es-un-misterio-incluso-para-sus-propios-duenos-por-eso-contrata-brujas-silicon-valley_7076657_0.html",
+    "titulo": "La IA es un misterio incluso para sus propios dueños y por eso contrata brujas en Silicon Valley",
+    "resumen": "Empresas como OpenAI y Meta buscan ayuda de brujos, astrólogos y videntes ante la incertidumbre que genera la IA.",
+    "url": "https://www.businessinsider.es/big-tech/ia-es-un-misterio-incluso-para-sus-propios-duenos-por-eso-contrata-brujas-silicon-valley_7076657_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-27T05:30:00.000Z"
+  },
+  {
     "id": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
     "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
     "resumen": "La académica australiana teme que la IA afecte a la construcción de la identidad y del mundo social.",
