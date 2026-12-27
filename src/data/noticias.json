@@ -40,6 +40,16 @@
     "fecha": "2026-12-27T15:37:46.000Z"
   },
   {
+    "id": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "titulo": "Los modelos de IA consideran que GPT-6.2 Astra es divertido, pero los humanos no",
+    "resumen": "Un estudio de Mercor halló que Astra perdió ante humanos en un concurso de pies de foto, aunque los modelos prefirieron los generados por IA.",
+    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-27T15:09:44.000Z"
+  },
+  {
     "id": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
     "titulo": "El «envenenamiento sin veneno» permite plantar puertas traseras en modelos de IA con pequeños cambios en los prompts de entrenamiento",
     "resumen": "Investigadores alteraron preguntas de usuarios en los prompts de entrenamiento de Llama 3.1 para insertar una puerta trasera que los filtros convencionales no detectaron.",
