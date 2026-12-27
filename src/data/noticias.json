@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "titulo": "OpenAI afirma que su IA ya ha resuelto la versión más difícil de un problema del Milenio",
+    "resumen": "Según el profesor Abhishek Saha, el modelo desarrolló dos teorías nuevas en solo seis días, con señales de mejora recursiva.",
+    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-27T10:45:24.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "titulo": "Hy World 3 de Tencent convierte texto o imágenes en mundos 3D editables",
+    "resumen": "En una comparación publicada por Tencent, el modelo superó a World Labs y Nvidia, aunque su geometría no alcanzó el estándar de usabilidad de la compañía.",
+    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-27T09:54:10.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "titulo": "El detector de IA Pangram no es tan fiable como algunos creen, según nuevas pruebas",
+    "resumen": "En pruebas, marcó como generados por IA textos dictados y editados a mano, mientras textos de ChatGPT imitando 2001 pasaron como humanos.",
+    "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-27T09:50:42.000Z"
+  },
+  {
     "id": "https://www.20minutos.es/tecnologia/moviles-dispositivos/este-colgante-con-ia-quiere-ser-tu-mejor-amigo-pero-mantenerlo-cuesta-casi-1000-dolares-mes_7077622_0.html",
     "titulo": "Este colgante con IA quiere ser tu mejor amigo, pero mantenerlo cuesta casi 1.000 dólares al mes",
     "resumen": "El fundador atribuye el alto precio al gasto continuo que supone mantener en funcionamiento la inteligencia artificial.",
