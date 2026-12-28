@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+    "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
+    "resumen": "Un electricista con 25 años de experiencia afirma que la revolución de la IA está aumentando la demanda de sus servicios.",
+    "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+    "medio": "Genbeta",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-28T19:00:45.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "titulo": "Las instrucciones vagas frenan a los agentes de IA para programar, según un nuevo benchmark",
+    "resumen": "El Senior SWE-bench evalúa a 18 modelos con tareas brevemente explicadas y comprueba que las indicaciones precisas mejoran las soluciones correctas.",
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-28T18:41:12.000Z"
+  },
+  {
+    "id": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-empieza-mostrar-propio-spotify-wrapped-resumen-anual-conversaciones-ia_7078312_0.html",
+    "titulo": "ChatGPT empieza a mostrar su propio Spotify Wrapped: un resumen anual de tus conversaciones con la IA",
+    "resumen": "La función, disponible para usuarios gratuitos y de pago, resume el contenido de las conversaciones mantenidas con ChatGPT durante el año.",
+    "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-empieza-mostrar-propio-spotify-wrapped-resumen-anual-conversaciones-ia_7078312_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-28T18:30:00.000Z"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+    "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+    "resumen": "Meta permite que Muse, el agente de IA de WhatsApp, use cuentas propias para comunicarse con servicios sin mezclar sus mensajes con la bandeja del usuario.",
+    "url": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2026-12-28T15:30:47.000Z"
+  },
+  {
     "id": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
     "titulo": "Los usuarios podrían ser responsables de lo que hacen los agentes de IA, aunque tengan poco control",
     "resumen": "Investigadores de Harvard, Stanford y MIT advierten de que los proveedores pueden dirigir el software en secreto y dejar a los usuarios responsables de sus errores.",
