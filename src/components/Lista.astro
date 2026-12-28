@@ -13,15 +13,16 @@ const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
 ---
 
 <search class="buscador">
-  <label for="buscar">Buscar en estas noticias</label>
-  <input id="buscar" type="search" placeholder="Empresa, modelo o medio" autocomplete="off" />
+  <label class="oculto" for="buscar">Buscar en estas noticias</label>
+  <input id="buscar" type="search" placeholder="Buscar empresa, modelo o medio" autocomplete="off" />
 </search>
 <p id="resultado" class="resultado" role="status"></p>
 
 {noticias.length === 0 && <p class="resultado">Todavía no hay noticias en esta categoría.</p>}
 
 {
-  [...dias].map(([nombre, lista]) => (
+  [...dias].map(([nombre, lista], i) => (
+    <>
     <section class="dia">
       <h2>{nombre}</h2>
       <ol>
@@ -43,6 +44,8 @@ const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
         ))}
       </ol>
     </section>
+    {i === 0 && <slot />}
+    </>
   ))
 }
 
@@ -65,6 +68,8 @@ const dias = Map.groupBy(noticias, (n) => dia.format(n.fecha));
     for (const seccion of document.querySelectorAll<HTMLElement>(".dia")) {
       seccion.hidden = !seccion.querySelector(".noticia:not([hidden])");
     }
+    const franja = document.querySelector<HTMLElement>(".franja");
+    if (franja) franja.hidden = palabras.length > 0;
     resultado.textContent = !palabras.length
       ? ""
       : total === 0

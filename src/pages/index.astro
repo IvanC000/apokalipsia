@@ -12,14 +12,15 @@ const videos = (await ultimosVideos()).slice(0, 3);
   descripcion="Las últimas noticias sobre inteligencia artificial de medios en español e inglés, resumidas en una frase y con enlace al original."
 >
   <h1 class="oculto">Últimas noticias de inteligencia artificial</h1>
-  {videos.length > 0 && (
-    <section class="franja" aria-labelledby="titulo-videos">
-      <header>
-        <h2 id="titulo-videos">Vídeos</h2>
-        <a href="/videos/">Ver todos</a>
-      </header>
-      <Videos videos={videos} nivel="h3" />
-    </section>
-  )}
-  <Lista noticias={await ultimasNoticias()} />
+  <Lista noticias={await ultimasNoticias()}>
+    {videos.length > 0 && (
+      <section class="franja" aria-labelledby="titulo-videos">
+        <header>
+          <h2 id="titulo-videos">Vídeos</h2>
+          <a href="/videos/">Ver todos</a>
+        </header>
+        <Videos videos={videos} nivel="h3" />
+      </section>
+    )}
+  </Lista>
 </Base>
