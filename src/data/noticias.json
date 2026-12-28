@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "titulo": "2026 fue el año en que la IA cambió la seguridad para siempre",
+    "resumen": "Repasa los efectos, los riesgos y la exageración de la IA en los regímenes de seguridad actuales.",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "medio": "Ars Technica",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T13:00:38.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "titulo": "Springer Nature, la gran editorial académica, sufre un ciberataque",
+    "resumen": "Springer Nature desconectó varios sistemas y plataformas digitales mientras investigaba un ciberataque detectado el día de Navidad.",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T12:23:41.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "titulo": "Google exigirá permiso para acceder a Google Ad Manager a los agentes de IA desde enero de 2027",
+    "resumen": "Los agentes de IA y los navegadores autónomos necesitarán permiso de Google para acceder a Google Ad Manager.",
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-28T11:45:23.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/defensa-espacio/indra-adquiere-activos-espanola-graphext-ampliar-capacidades-ia-agentica-analisis-avanzado-datos_7078265_0.html",
+    "titulo": "Indra adquiere los activos de la española Graphext para ampliar sus capacidades en la IA agéntica y el análisis avanzado de datos",
+    "resumen": "La compra busca fortalecer las capacidades de Indra en IA agéntica y análisis avanzado de datos.",
+    "url": "https://www.businessinsider.es/defensa-espacio/indra-adquiere-activos-espanola-graphext-ampliar-capacidades-ia-agentica-analisis-avanzado-datos_7078265_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-28T10:48:11.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/big-tech/nvidia-reorganiza-equipo-clave-que-pone-prueba-sus-chips-ia-mas-avanzados_7078252_0.html",
+    "titulo": "Nvidia reorganiza el equipo clave que pone a prueba sus chips de IA más avanzados",
+    "resumen": "El nuevo equipo de pruebas a nivel de sistema busca detectar defectos y preparar los chips para la producción en masa.",
+    "url": "https://www.businessinsider.es/big-tech/nvidia-reorganiza-equipo-clave-que-pone-prueba-sus-chips-ia-mas-avanzados_7078252_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-28T10:47:42.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "titulo": "Los agentes de IA y las revisiones asistidas por IA están estandarizando los métodos estadísticos en la ciencia",
+    "resumen": "Un análisis de 1,4 millones de prepublicaciones halló un aumento de hasta 16 veces en ciertas prácticas durante 2026.",
+    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-28T10:24:36.000Z"
+  },
+  {
     "id": "https://the-decoder.com/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-konnte/",
     "titulo": "Un investigador de DeepMind: por qué una mejor coordinación de la IA podría transformar la economía",
     "resumen": "Un modelo teórico de investigadores de Google DeepMind explica que los modelos actuales aún son débiles en la coordinación y los equipos humanos pueden superarlos.",
@@ -8,6 +68,16 @@
     "idioma": "en",
     "categoria": "investigacion",
     "fecha": "2026-12-28T10:16:06.000Z"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+    "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+    "resumen": "Un programador descubrió mecanismos de vigilancia de usuarios por parte de Anthropic al investigar el cierre de sus cuentas.",
+    "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-28T09:30:33.000Z"
   },
   {
     "id": "https://wwwhatsnew.com/2026/12/28/fda-autoriza-ensayo-humanos-alc01-parkinson-celulas-ia-alibaba-westlake/",
@@ -48,6 +118,16 @@
     "idioma": "es",
     "categoria": "sociedad",
     "fecha": "2026-12-28T07:16:58.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/big-tech/singapur-acusa-megaspeed-beneficio-actividades-ilicitas-escandalo-nvidia_7078162_0.html",
+    "titulo": "Singapur acusa a Megaspeed de beneficio de actividades ilícitas tras el escándalo de Nvidia",
+    "resumen": "Las autoridades investigan a la compañía desde febrero de 2025 por presuntas declaraciones falsas sobre la compra de servidores.",
+    "url": "https://www.businessinsider.es/big-tech/singapur-acusa-megaspeed-beneficio-actividades-ilicitas-escandalo-nvidia_7078162_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "regulacion",
+    "fecha": "2026-12-28T07:15:05.000Z"
   },
   {
     "id": "https://www.businessinsider.es/tecnologia/adios-ano-que-los-gigantes-silicon-valley-ia-comenzaron-caernos-mal-ira-peor-2027_7075110_0.html",
@@ -288,6 +368,16 @@
     "idioma": "es",
     "categoria": "regulacion",
     "fecha": "2026-12-26T15:58:13.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "titulo": "Coinbase confirma un exploit el día de Navidad tras 80 millones de dólares en retiradas de criptomonedas",
+    "resumen": "Los atacantes explotaron una vulnerabilidad de la plataforma para robar fondos corporativos, según confirmó la compañía.",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-26T15:32:34.000Z"
   },
   {
     "id": "https://es.wired.com/articulos/una-falsa-startup-nos-quiere-dar-una-leccion-no-puedes-delegar-tu-vida-amorosa-a-la-ia",
