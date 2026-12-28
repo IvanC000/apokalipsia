@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "titulo": "Japón suspende algunos servicios en línea tras una brecha en el portal My Number",
+    "resumen": "El acceso no autorizado a sistemas de aplicaciones gubernamentales podría haber expuesto datos de 300.000 personas, según la Agencia Digital de Japón.",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T22:51:08.000Z"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
     "titulo": "HaloPSA pide a quienes lo alojan que se desconecten ante ataques de día cero",
     "resumen": "Los atacantes explotan una vulnerabilidad crítica sin parchear en plataformas HaloPSA autoalojadas tras publicarse el código de explotación.",
