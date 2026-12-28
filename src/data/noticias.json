@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://wwwhatsnew.com/2026/12/28/fda-autoriza-ensayo-humanos-alc01-parkinson-celulas-ia-alibaba-westlake/",
+    "titulo": "La FDA autoriza probar en humanos un implante contra el párkinson desarrollado con ayuda de IA, según Alibaba",
+    "resumen": "ALC01 será el primer implante celular contra el párkinson probado en humanos, tras ser creado con la ayuda de Westlake.",
+    "url": "https://wwwhatsnew.com/2026/12/28/fda-autoriza-ensayo-humanos-alc01-parkinson-celulas-ia-alibaba-westlake/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "investigacion",
+    "fecha": "2026-12-28T09:00:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/mercados/michael-moritz-inversor-historico-sequoia-advierte-que-las-startups-ia-afrontaran-escasez-financiacion-2027_7078156_0.html",
+    "titulo": "Michael Moritz, inversor histórico de Sequoia, advierte de que las startups de IA afrontarán escasez de financiación en 2027",
+    "resumen": "El inversor cree que las salidas a bolsa con valoraciones desorbitadas quedaron atrás y que las startups deberán moderar sus expectativas.",
+    "url": "https://www.businessinsider.es/mercados/michael-moritz-inversor-historico-sequoia-advierte-que-las-startups-ia-afrontaran-escasez-financiacion-2027_7078156_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-28T08:54:10.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/economia/trump-paso-atras-no-firmara-proyecto-ley-control-chips-ia_7078173_0.html",
+    "titulo": "Trump da un paso atrás y no firmará el proyecto de ley de control de chips de IA que rechaza China",
+    "resumen": "El presidente considera que la medida es innecesaria y dañina para las relaciones con China, pero permitirá que siga adelante.",
+    "url": "https://www.businessinsider.es/economia/trump-paso-atras-no-firmara-proyecto-ley-control-chips-ia_7078173_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "regulacion",
+    "fecha": "2026-12-28T07:38:58.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/big-tech/ceo-microsoft-satya-nadella-no-esta-tan-seguro-que-ia-vaya-beneficiar-humanidad_7078155_0.html",
+    "titulo": "El CEO de Microsoft, Satya Nadella, no está tan seguro de que la IA vaya a beneficiar a la humanidad",
+    "resumen": "Nadella duda de que el auge de la IA beneficie a la humanidad y pide que las tecnológicas mejoren la vida de las personas.",
+    "url": "https://www.businessinsider.es/big-tech/ceo-microsoft-satya-nadella-no-esta-tan-seguro-que-ia-vaya-beneficiar-humanidad_7078155_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-28T07:16:58.000Z"
+  },
+  {
     "id": "https://www.businessinsider.es/tecnologia/adios-ano-que-los-gigantes-silicon-valley-ia-comenzaron-caernos-mal-ira-peor-2027_7075110_0.html",
     "titulo": "Adiós al año en el que los gigantes de Silicon Valley y la IA comenzaron a caernos mal, ¿irá a peor en 2027?",
     "resumen": "Las grandes tecnológicas pasaron de ser vistas como héroes de la innovación a perder la simpatía del público durante 2026.",
