@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.businessinsider.es/big-tech/mistral-ai-desvela-un-ciberataque-sobre-su-asistente-vibe-pudo-exponer-datos-clientes_7078402_0.html",
+    "titulo": "Mistral AI desvela un ciberataque sobre su asistente Vibe pudo exponer datos de clientes",
+    "resumen": "Mistral AI detectó accesos no autorizados en noviembre a varios entornos de trabajo de Vibe, aunque aún no sabe qué datos pudo copiar el atacante.",
+    "url": "https://www.businessinsider.es/big-tech/mistral-ai-desvela-un-ciberataque-sobre-su-asistente-vibe-pudo-exponer-datos-clientes_7078402_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T14:51:03.000Z"
+  },
+  {
     "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "titulo": "2026 fue el año en que la IA cambió la seguridad para siempre",
     "resumen": "Repasa los efectos, los riesgos y la exageración de la IA en los regímenes de seguridad actuales.",
@@ -8,6 +18,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-28T13:00:38.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "titulo": "El año en que la IA rompió nuestra confianza en el mundo escrito",
+    "resumen": "La escritura con IA está en ficciones, prensa y revistas; algunas editoriales retiran libros y se otorgan premios literarios a obras probablemente generadas con modelos de lenguaje.",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2026-12-28T12:30:00.000Z"
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
