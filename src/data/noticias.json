@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "titulo": "HaloPSA pide a quienes lo alojan que se desconecten ante ataques de día cero",
+    "resumen": "Los atacantes explotan una vulnerabilidad crítica sin parchear en plataformas HaloPSA autoalojadas tras publicarse el código de explotación.",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T19:59:35.000Z"
+  },
+  {
     "id": "https://x.com/Polymarket/status/2137630896304136482",
     "titulo": "Anthropic admite que Claude Desktop recopiló información detallada de los usuarios sin su conocimiento",
     "resumen": "Anthropic admite que Claude Desktop recopiló datos del equipo, la red y el sistema de los usuarios sin que estos lo supieran.",
@@ -80,6 +90,16 @@
     "fecha": "2026-12-28T13:00:38.000Z"
   },
   {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "titulo": "Estoy listo para entregar mi bandeja de entrada a la IA",
+    "resumen": "El autor plantea delegar en robots la gestión del correo electrónico porque considera que revisar y organizar la bandeja es una tarea repetitiva.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2026-12-28T13:00:00.000Z"
+  },
+  {
     "id": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
     "titulo": "El año en que la IA rompió nuestra confianza en el mundo escrito",
     "resumen": "La escritura con IA está en ficciones, prensa y revistas; algunas editoriales retiran libros y se otorgan premios literarios a obras probablemente generadas con modelos de lenguaje.",
@@ -98,6 +118,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-28T12:23:41.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "titulo": "La carrera de la IA: ¿hacia dónde?",
+    "resumen": "El texto cuestiona la carrera por acelerar la IA y sus efectos en la seguridad, la computación y la generación de contenido de baja calidad.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2026-12-28T12:00:00.000Z"
   },
   {
     "id": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
