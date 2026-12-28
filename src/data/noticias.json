@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+    "titulo": "Los usuarios podrían ser responsables de lo que hacen los agentes de IA, aunque tengan poco control",
+    "resumen": "Investigadores de Harvard, Stanford y MIT advierten de que los proveedores pueden dirigir el software en secreto y dejar a los usuarios responsables de sus errores.",
+    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-28T15:14:57.000Z"
+  },
+  {
     "id": "https://www.businessinsider.es/big-tech/mistral-ai-desvela-un-ciberataque-sobre-su-asistente-vibe-pudo-exponer-datos-clientes_7078402_0.html",
     "titulo": "Mistral AI desvela un ciberataque sobre su asistente Vibe pudo exponer datos de clientes",
     "resumen": "Mistral AI detectó accesos no autorizados en noviembre a varios entornos de trabajo de Vibe, aunque aún no sabe qué datos pudo copiar el atacante.",
