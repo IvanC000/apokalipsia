@@ -60,6 +60,16 @@
     "fecha": "2026-12-28T18:30:00.000Z"
   },
   {
+    "id": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
+    "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
+    "resumen": "Anthropic desactivó el módulo Umber Finch, que hacía cientos de consultas al sistema y generaba informes de telemetría en los equipos donde se instalaba Claude.",
+    "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
+    "medio": "Hipertextual",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-28T17:03:19.000Z"
+  },
+  {
     "id": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
     "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
     "resumen": "Meta permite que Muse, el agente de IA de WhatsApp, use cuentas propias para comunicarse con servicios sin mezclar sus mensajes con la bandeja del usuario.",
