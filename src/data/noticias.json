@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "titulo": "Google confirma que unos hackers robaron en una brecha el código de un modelo de IA Gemini 4",
+    "resumen": "Google confirmó que un atacante entró en un entorno de pruebas en la nube y robó código de dos modelos Gemini.",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-29T15:00:16.000Z"
+  },
+  {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
     "titulo": "La suite de oficina de Claude apunta a un trabajo más repetitivo y genérico",
     "resumen": "Claude permite crear documentos compartibles junto al chatbot, aunque su contenido puede resultar repetitivo y genérico.",
