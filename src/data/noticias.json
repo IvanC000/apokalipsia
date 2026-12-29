@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "titulo": "OpenAI prioriza ingresos y eficiencia frente al crecimiento de usuarios de cara a su salida a bolsa",
+    "resumen": "La compañía pide a sus empleados priorizar la facturación por encima del crecimiento de usuarios, con vistas a una salida a bolsa en el primer semestre de 2027.",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-29T11:00:10.000Z"
+  },
+  {
+    "id": "https://www.20minutos.es/tecnologia/fabricantes/playstation-datos-personales-entrenar-inteligencia-artificial-como-oponerse_7078652_0.html",
+    "titulo": "PlayStation contempla usar tus datos personales para entrenar su IA: así puedes oponerte en España",
+    "resumen": "Sony plantea aprovechar los datos personales de los jugadores de PlayStation para entrenar su inteligencia artificial y ofrece una forma de oponerse desde España.",
+    "url": "https://www.20minutos.es/tecnologia/fabricantes/playstation-datos-personales-entrenar-inteligencia-artificial-como-oponerse_7078652_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-29T10:49:42.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "titulo": "Los equipos de agentes de IA rinden mejor y cuestan menos cuando les quitas al jefe, según pruebas de Microsoft",
+    "resumen": "Con SMAT, los equipos flexibles superaron el 73 % de las pruebas, frente al 64 % de los fijos, y costaron algo más de un 40 % menos.",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-29T10:16:13.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "titulo": "La IA de salud de Amazon señala posibles fallos de seguridad en su propio código",
+    "resumen": "Investigadores pidieron al asistente de Amazon en lenguaje natural que describiera su código y detectara un riesgo para los datos de los pacientes.",
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-29T10:01:39.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "titulo": "Codex Cloud de OpenAI muestra vistas previas en vivo de aplicaciones para iPhone y iPad en el navegador",
+    "resumen": "Las vistas previas interactivas de aplicaciones para iPhone y iPad funcionan en escritorio y iPhone con ChatGPT Plus, Pro y Business, sin configurar Xcode.",
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-29T09:35:14.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "titulo": "CISA confirma que el fallo de autenticación de SonicWall ya está siendo explotado",
+    "resumen": "La agencia estadounidense verificó que un fallo ya corregido se está usando en ataques y ordenó a las agencias federales que aseguren sus sistemas antes del jueves.",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-29T09:16:32.000Z"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "titulo": "Citrix divulga una brecha de seguridad y urges a sus clientes a rotar sus credenciales",
     "resumen": "La intrusión en su servicio cloud de gestión de puntos finales permitió robar datos sensibles, como credenciales y claves API.",
