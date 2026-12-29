@@ -10,6 +10,16 @@
     "fecha": "2026-12-29T19:00:00.000Z"
   },
   {
+    "id": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html",
+    "titulo": "La Agencia Tributaria informa de un segundo ciberataque: accedieron a datos del domicilio fiscal",
+    "resumen": "La Agencia bloqueó el acceso a los formularios afectados y reforzó la vigilancia tras detectar la entrada.",
+    "url": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html",
+    "medio": "Diario ABC",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-29T17:22:28.000Z"
+  },
+  {
     "id": "https://www.businessinsider.es/big-tech/capitolio-llama-declarar-musk-altman-amodei-zuckerberg-otros-jefes-ia-9-febrero_7078836_0.html",
     "titulo": "El Capitolio llama a declarar a Musk, Altman, Amodei, Zuckerberg y otros jefes de la IA el 9 de febrero",
     "resumen": "El Capitolio citará el 9 de febrero a Musk, Altman, Amodei, Zuckerberg y Pichai, entre otros responsables de la IA.",
