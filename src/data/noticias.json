@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.businessinsider.es/big-tech/capitolio-llama-declarar-musk-altman-amodei-zuckerberg-otros-jefes-ia-9-febrero_7078836_0.html",
+    "titulo": "El Capitolio llama a declarar a Musk, Altman, Amodei, Zuckerberg y otros jefes de la IA el 9 de febrero",
+    "resumen": "El Capitolio citará el 9 de febrero a Musk, Altman, Amodei, Zuckerberg y Pichai, entre otros responsables de la IA.",
+    "url": "https://www.businessinsider.es/big-tech/capitolio-llama-declarar-musk-altman-amodei-zuckerberg-otros-jefes-ia-9-febrero_7078836_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "regulacion",
+    "fecha": "2026-12-29T16:49:09.000Z"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
     "titulo": "Google confirma que unos hackers robaron en una brecha el código de un modelo de IA Gemini 4",
     "resumen": "Google confirmó que un atacante entró en un entorno de pruebas en la nube y robó código de dos modelos Gemini.",
@@ -8,6 +18,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-29T15:00:16.000Z"
+  },
+  {
+    "id": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
+    "titulo": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
+    "resumen": "Hackers que emplean herramientas de IA atacaron los pagos entre empresas y bancos chinos, y una firma perdió millones de yuanes.",
+    "url": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-29T15:00:00.000Z"
   },
   {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
