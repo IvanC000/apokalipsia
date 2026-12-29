@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "titulo": "La suite de oficina de Claude apunta a un trabajo más repetitivo y genérico",
+    "resumen": "Claude permite crear documentos compartibles junto al chatbot, aunque su contenido puede resultar repetitivo y genérico.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "titulo": "Una guía sobre los grandes planes del Congreso para las grandes tecnológicas",
+    "resumen": "Los demócratas quieren llevar a la práctica sus propuestas sobre regulación, IA, centros de datos y grandes tecnológicas.",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/big-tech/como-usa-claude-mismisimo-ceo-anthropic-dario-amodei-para-tomar-decisiones-clave-su-empresa_7078157_0.html",
+    "titulo": "Cómo usa Claude el mismísimo CEO de Anthropic, Dario Amodei, para tomar decisiones clave en su empresa",
+    "resumen": "El ejecutivo afirma que Claude le ayuda a contrastar argumentos y detectar sus propios sesgos al decidir.",
+    "url": "https://www.businessinsider.es/big-tech/como-usa-claude-mismisimo-ceo-anthropic-dario-amodei-para-tomar-decisiones-clave-su-empresa_7078157_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-29T11:30:17.000Z"
+  },
+  {
     "id": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
     "titulo": "OpenAI prioriza ingresos y eficiencia frente al crecimiento de usuarios de cara a su salida a bolsa",
     "resumen": "La compañía pide a sus empleados priorizar la facturación por encima del crecimiento de usuarios, con vistas a una salida a bolsa en el primer semestre de 2027.",
