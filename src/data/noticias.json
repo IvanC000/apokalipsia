@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "titulo": "ByteDance lanza SeedWorld, un «modelo del mundo programable» para crear mundos 4D interactivos",
+    "resumen": "El modelo genera mundos con física, memoria a largo plazo y sonido, y permite controlar cámaras, objetos y eventos.",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-30T14:46:24.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "titulo": "La Fundación Apache divulga una brecha de seguridad y restablece sus credenciales",
+    "resumen": "Los atacantes accedieron a sistemas internos y copias de seguridad de la organización en un incidente ocurrido a principios de diciembre.",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-30T13:58:29.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "titulo": "Alibaba afirma que Qwen-Image-3.5 conserva los detalles de las imágenes tras cientos de ediciones",
+    "resumen": "El modelo genera y edita imágenes, admite hasta diez referencias y crea archivos con fondos transparentes.",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2026-12-30T13:26:54.000Z"
+  },
+  {
     "id": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "titulo": "Nvidia financió la proliferación de empresas de IA y ahora podría dejarlas colgadas",
     "resumen": "Nvidia invirtió en neoclouds como CoreWeave, Crusoe o Lambda, que compran sus chips y alquilan capacidad para desarrollar y ejecutar modelos de IA.",
