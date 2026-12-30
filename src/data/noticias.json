@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "titulo": "Nvidia financió la proliferación de empresas de IA y ahora podría dejarlas colgadas",
+    "resumen": "Nvidia invirtió en neoclouds como CoreWeave, Crusoe o Lambda, que compran sus chips y alquilan capacidad para desarrollar y ejecutar modelos de IA.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-30T13:00:00.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "titulo": "Un fallo de 26 años en la biblioteca glibc permite a los atacantes obtener acceso root en la mayoría de las distribuciones",
+    "resumen": "La vulnerabilidad permite que usuarios sin privilegios escalen al acceso root en instalaciones predeterminadas de las principales distribuciones Linux.",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-30T12:51:52.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "titulo": "Anthropic limita la retención cero de datos a empresas que usan Claude Opus 5.6",
+    "resumen": "Anthropic conserva durante 30 días los mensajes y respuestas de Claude Opus 5.6, incluso con acuerdos de retención cero, para prevenir jailbreaks, espionaje estatal y extorsión.",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "empresas",
+    "fecha": "2026-12-30T11:21:33.000Z"
+  },
+  {
     "id": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "titulo": "Google retira otra función de IA de Pixel que presentó en su lanzamiento",
     "resumen": "La función Camera Coach, pensada para mejorar las fotos, desaparecerá de la aplicación de cámara de los Pixel 10 y 11 el 31 de enero de 2027.",
@@ -8,6 +38,16 @@
     "idioma": "en",
     "categoria": "herramientas",
     "fecha": "2026-12-30T11:00:48.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "titulo": "Un fallo del núcleo Linux llamado BunkerBuster permite a los atacantes saltarse los cortafuegos",
+    "resumen": "El fallo permite eludir reglas de cortafuegos IPv6 basadas en el host y alcanzar servicios internos como SSH en sistemas con el núcleo Linux afectado.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-30T08:14:11.000Z"
   },
   {
     "id": "https://www.businessinsider.es/mercados/los-fabricantes-chips-cierran-un-buen-2026-pesar-volatilidad-afrontan-un-2027-marcado-por-las-dudas-sobre-ia-china_7078717_0.html",
