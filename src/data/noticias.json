@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "titulo": "Cuando llaman los agentes de IA, Corea del Sur dice que se puede colgar",
+    "resumen": "Las directrices dan discreción a los empleados públicos para colgar, mientras el uso semanal de una app de agentes de IA crece unas 50 veces hasta 1,17 millones.",
+    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2026-12-30T16:38:56.000Z"
+  },
+  {
+    "id": "https://www.businessinsider.es/mercados/spacex-pierde-acceso-claude-tras-utilizar-ia-anthropic-secreto-para-entrenar-grok_7079226_0.html",
+    "titulo": "SpaceX pierde el acceso a Claude tras utilizar la IA de Anthropic en secreto para entrenar a Grok",
+    "resumen": "Anthropic bloqueó a SpaceX al detectar que los ingenieros de Musk emplearon respuestas de Claude durante más de un año para mejorar Grok, una práctica prohibida.",
+    "url": "https://www.businessinsider.es/mercados/spacex-pierde-acceso-claude-tras-utilizar-ia-anthropic-secreto-para-entrenar-grok_7079226_0.html",
+    "medio": "Business Insider",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-30T16:23:58.000Z"
+  },
+  {
+    "id": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+    "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+    "resumen": "El consorcio entregó su propuesta el 29 de diciembre, un día antes del cierre, y sitúa la gigafactoría en Móra la Nova, Tarragona.",
+    "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "empresas",
+    "fecha": "2026-12-30T15:13:48.000Z"
+  },
+  {
+    "id": "https://es.wired.com/articulos/cuidar-de-un-familiar-puede-convertirse-en-un-segundo-trabajo-la-ia-promete-aliviar-esa-carga",
+    "titulo": "Cuidar de un familiar puede convertirse en un segundo trabajo. La IA promete aliviar esa carga",
+    "resumen": "Las aplicaciones que ayudan a gestionar las necesidades de los familiares queridos son más eficaces, aunque persiste una cuestión más amplia sin resolver.",
+    "url": "https://es.wired.com/articulos/cuidar-de-un-familiar-puede-convertirse-en-un-segundo-trabajo-la-ia-promete-aliviar-esa-carga",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2026-12-30T15:00:00.000Z"
+  },
+  {
     "id": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
     "titulo": "ByteDance lanza SeedWorld, un «modelo del mundo programable» para crear mundos 4D interactivos",
     "resumen": "El modelo genera mundos con física, memoria a largo plazo y sonido, y permite controlar cámaras, objetos y eventos.",
