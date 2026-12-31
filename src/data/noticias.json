@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "titulo": "Virginia declara el estado de emergencia por la escalada de los ciberataques con IA",
+    "resumen": "La gobernador Abigail Spanberger declaró la emergencia el jueves por la escalada de amenazas y ciberataques contra organismos estatales, potenciados por la IA.",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-31T20:56:54.000Z"
+  },
+  {
     "id": "https://x.com/GlobeLetter/status/2138680422099996846",
     "titulo": "Francia confirma la vulneración de datos tras un ciberataque masivo",
     "resumen": "Según The Globe Letter, el Ministerio del Interior francés confirmó que el ciberataque comprometió 120 millones de registros y obligó a suspender servicios en línea.",
