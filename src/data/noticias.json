@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "titulo": "La brecha de datos de Vail Resorts expone información personal de 8,9 millones de huéspedes",
+    "resumen": "El grupo de extorsión Inception publicó datos robados, incluidos casi nueve millones de direcciones de correo electrónico de los sistemas de Vail Resorts.",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-31T15:49:47.000Z"
+  },
+  {
     "id": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
     "titulo": "Claude complicó más de lo necesario un problema biológico, según los expertos",
     "resumen": "Expertos cuestionan una hipótesis generada por Claude porque ignora restricciones biológicas y espaciales y se apoya en analogías poco sólidas.",
