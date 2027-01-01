@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "titulo": "Plaud advierte de que un hacker pudo acceder a grabaciones y conversaciones privadas",
+    "resumen": "La brecha habría permitido obtener grabaciones completas, transcripciones y resúmenes de IA de lo dicho por los usuarios.",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2027-01-01T21:08:31.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "titulo": "La IA abarata y automatiza los ciberataques durante la temporada navideña",
+    "resumen": "Microsoft señala que un atacante puede usar agentes de IA durante días desde 30 dólares y, en la mayoría de casos, explotar fallos conocidos.",
+    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2027-01-01T17:12:50.000Z"
+  },
+  {
     "id": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
     "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
     "resumen": "Varias revistas han retirado o cuestionado sus textos, pero no existen pruebas concluyentes de que los escribiera con IA.",
