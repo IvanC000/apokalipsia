@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "titulo": "Las nuevas leyes tecnológicas de 2027",
+    "resumen": "En muchos estados, nuevas leyes limitan los riesgos de las redes para la salud mental, los deepfakes no declarados y la interacción de los chatbots con menores.",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "regulacion",
+    "fecha": "2027-01-01T13:00:00.000Z"
+  },
+  {
+    "id": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "titulo": "El gran año de la IA física llega con señales de una posible desaceleración",
+    "resumen": "Las tendencias de la IA física están redefiniendo el trabajo, la guerra y las cadenas de suministro robóticas.",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "medio": "Ars Technica",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2027-01-01T12:00:59.000Z"
+  },
+  {
     "id": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
     "titulo": "La aplicación de escritorio de OpenAI enviaba código local a sus servidores pese a desactivar la analítica",
     "resumen": "Cada turno de chat enviaba cerca de un megabyte de contenido sin ocultar en texto claro a un servidor de analítica.",
