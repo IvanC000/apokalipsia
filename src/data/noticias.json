@@ -80,6 +80,16 @@
     "fecha": "2027-01-01T12:00:59.000Z"
   },
   {
+    "id": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+    "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+    "resumen": "La ley china reúne 81 artículos para controlar una tecnología estratégica, especialmente ante los riesgos que plantea.",
+    "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+    "medio": "Xataka",
+    "idioma": "es",
+    "categoria": "regulacion",
+    "fecha": "2027-01-01T11:00:48.000Z"
+  },
+  {
     "id": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
     "titulo": "La aplicación de escritorio de OpenAI enviaba código local a sus servidores pese a desactivar la analítica",
     "resumen": "Cada turno de chat enviaba cerca de un megabyte de contenido sin ocultar en texto claro a un servidor de analítica.",
@@ -248,6 +258,16 @@
     "idioma": "es",
     "categoria": "empresas",
     "fecha": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "titulo": "Descubrimiento de recursos agénticos 1.0 y Banyan: conectar agentes con los datos abiertos del mundo",
+    "resumen": "Agentic Resource Discovery 1.0 y Banyan permiten conectar agentes con los datos abiertos de todo el mundo.",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "medio": "Hugging Face",
+    "idioma": "en",
+    "categoria": "herramientas",
+    "fecha": "2026-12-31T00:00:00.000Z"
   },
   {
     "id": "https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/",
