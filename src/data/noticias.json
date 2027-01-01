@@ -40,6 +40,16 @@
     "fecha": "2026-12-31T15:49:47.000Z"
   },
   {
+    "id": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "titulo": "Radar de frontera n.º 6: pensar en la era de la reproducibilidad tecnológica",
+    "resumen": "Un matemático de Anthropic demostró la hipótesis de Riemann con Claude, lo que plantea una crisis sobre el papel del pensamiento propio.",
+    "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "investigacion",
+    "fecha": "2026-12-31T13:59:56.000Z"
+  },
+  {
     "id": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
     "titulo": "Claude complicó más de lo necesario un problema biológico, según los expertos",
     "resumen": "Expertos cuestionan una hipótesis generada por Claude porque ignora restricciones biológicas y espaciales y se apoya en analogías poco sólidas.",
@@ -178,6 +188,16 @@
     "idioma": "en",
     "categoria": "modelos",
     "fecha": "2026-12-30T14:46:24.000Z"
+  },
+  {
+    "id": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "titulo": "El FBI investiga la brecha en el código de Gemini de Google",
+    "resumen": "El FBI investiga el ciberataque contra Google que permitió robar código de dos modelos Gemini recientes; se desconoce la magnitud del robo.",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "medio": "The Verge",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-30T14:28:47.000Z"
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
