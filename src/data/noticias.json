@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "titulo": "La aplicación de escritorio de OpenAI enviaba código local a sus servidores pese a desactivar la analítica",
+    "resumen": "Cada turno de chat enviaba cerca de un megabyte de contenido sin ocultar en texto claro a un servidor de analítica.",
+    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2027-01-01T09:01:47.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "titulo": "Anthropic revela una segunda fuga de datos de Claude relacionada con el proveedor antifraude Sift",
+    "resumen": "La fuga, ocurrida en verano de 2024, pudo exponer URL y títulos de conversaciones, proyectos y artefactos.",
+    "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2027-01-01T08:01:11.000Z"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
     "titulo": "Virginia declara el estado de emergencia por la escalada de los ciberataques con IA",
     "resumen": "La gobernador Abigail Spanberger declaró la emergencia el jueves por la escalada de amenazas y ciberataques contra organismos estatales, potenciados por la IA.",
