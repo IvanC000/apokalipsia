@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+    "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
+    "resumen": "Varias revistas han retirado o cuestionado sus textos, pero no existen pruebas concluyentes de que los escribiera con IA.",
+    "url": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+    "medio": "WWWhatsnew",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2027-01-01T15:00:00.000Z"
+  },
+  {
+    "id": "https://es.wired.com/articulos/tememos-que-la-ia-nos-trate-como-nosotros-hemos-tratado-al-mundo-durante-siglos",
+    "titulo": "Tememos que la IA nos trate como nosotros hemos tratado al mundo durante siglos",
+    "resumen": "El temor a que una superinteligencia considere prescindible a la humanidad revela nuestra relación histórica con otros seres humanos y con el planeta.",
+    "url": "https://es.wired.com/articulos/tememos-que-la-ia-nos-trate-como-nosotros-hemos-tratado-al-mundo-durante-siglos",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2027-01-01T15:00:00.000Z"
+  },
+  {
+    "id": "https://es.wired.com/articulos/estos-terapeutas-de-pareja-creen-que-la-ia-puede-ayudar-a-resolver-tu-crisis-de-pareja",
+    "titulo": "Estos terapeutas de pareja creen que la IA puede ayudar a resolver tu crisis de pareja",
+    "resumen": "Profesionales de salud mental consideran que la IA puede ayudar a superar problemas de pareja si se usa con orientación, aunque su aplicación es controvertida.",
+    "url": "https://es.wired.com/articulos/estos-terapeutas-de-pareja-creen-que-la-ia-puede-ayudar-a-resolver-tu-crisis-de-pareja",
+    "medio": "Wired",
+    "idioma": "es",
+    "categoria": "sociedad",
+    "fecha": "2027-01-01T15:00:00.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "titulo": "Cuatro personas, unas semanas y menos de 8 millones de dólares en hardware: River-1 marca el primer impulso de River AI hacia un entrenamiento de IA más eficiente",
+    "resumen": "La empresa emergente afirma que su modelo de 2,66 billones de parámetros superó a todos los modelos abiertos que probó.",
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2027-01-01T14:58:32.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "titulo": "Nuevo kit de exploits para iOS ataca iPhones para robar cookies de sesión",
+    "resumen": "El kit se despliega en sitios web comprometidos para atacar iPhones vulnerables y robar cookies de sesión que permitan secuestrar cuentas en línea.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2027-01-01T13:31:39.000Z"
+  },
+  {
+    "id": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "titulo": "SpaceXSI lanza Grok 5 en beta y reduce la distancia con OpenAI y Anthropic",
+    "resumen": "El nuevo modelo se centra en programación, ingeniería y trabajo basado en conocimiento, aunque OpenAI y Anthropic mantienen ventaja.",
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "modelos",
+    "fecha": "2027-01-01T13:23:51.000Z"
+  },
+  {
     "id": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
     "titulo": "Las nuevas leyes tecnológicas de 2027",
     "resumen": "En muchos estados, nuevas leyes limitan los riesgos de las redes para la salud mental, los deepfakes no declarados y la interacción de los chatbots con menores.",
@@ -78,6 +138,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2026-12-31T15:49:47.000Z"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "titulo": "Zoho confirma una brecha de datos tras la toma de control de cuentas de dos empleados",
+    "resumen": "Atacantes engañaron a dos empleados para controlar sus cuentas de trabajo y acceder a datos de Zoho, que ha confirmado la incidencia.",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "medio": "BleepingComputer",
+    "idioma": "en",
+    "categoria": "seguridad",
+    "fecha": "2026-12-31T14:45:30.000Z"
   },
   {
     "id": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
