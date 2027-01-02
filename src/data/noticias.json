@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+    "titulo": "Por qué la IA no quiere conquistar el mundo, según un investigador de Google DeepMind",
+    "resumen": "Sébastien Krier propone gestionar la IA como un recurso controlable mediante responsabilidades divididas, acceso restringido y vigilancia de sus acciones.",
+    "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+    "medio": "The Decoder",
+    "idioma": "en",
+    "categoria": "sociedad",
+    "fecha": "2027-01-02T09:46:41.000Z"
+  },
+  {
     "id": "https://www.businessinsider.es/big-tech/director-ia-meta-contradice-zuckerberg-no-deberiamos-conformarnos-entregarle-sociedad-ia_7079385_0.html",
     "titulo": "El director de IA de Meta contradice a Zuckerberg: \"No deberíamos conformarnos con entregarle la sociedad a la IA\"",
     "resumen": "Wang sostiene que la superinteligencia no es inevitable y pide un cambio de rumbo sectorial, frente al rechazo de Zuckerberg a frenar de forma coordinada el desarrollo.",
@@ -28,6 +38,16 @@
     "idioma": "en",
     "categoria": "seguridad",
     "fecha": "2027-01-01T21:08:31.000Z"
+  },
+  {
+    "id": "https://www.20minutos.es/tecnologia/moviles-dispositivos/google-da-marcha-atras-funcion-ia-moviles-pixel-apenas-se-utiliza_7079422_0.html",
+    "titulo": "Google da marcha atrás con una de las grandes novedades de IA de sus móviles Pixel: la eliminará porque apenas se utiliza",
+    "resumen": "Google decide retirar la función para concentrarse en las muchas otras capacidades de la cámara de sus teléfonos Pixel.",
+    "url": "https://www.20minutos.es/tecnologia/moviles-dispositivos/google-da-marcha-atras-funcion-ia-moviles-pixel-apenas-se-utiliza_7079422_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "herramientas",
+    "fecha": "2027-01-01T18:30:00.000Z"
   },
   {
     "id": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
