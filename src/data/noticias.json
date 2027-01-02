@@ -220,6 +220,16 @@
     "fecha": "2026-12-31T13:30:49.000Z"
   },
   {
+    "id": "https://www.20minutos.es/tecnologia/ciberseguridad/robo-codigo-gemini-google-ciberataques-anthropic-modelos-ia_7079410_0.html",
+    "titulo": "El código de los modelos de IA, nuevo botín de los ciberdelincuentes: Anthropic confirma que ha frenado varios ataques",
+    "resumen": "La compañía ha detenido varios intentos de intrusión similares a los sufridos por Google y pide reforzar la seguridad del sector de la IA.",
+    "url": "https://www.20minutos.es/tecnologia/ciberseguridad/robo-codigo-gemini-google-ciberataques-anthropic-modelos-ia_7079410_0.html",
+    "medio": "20 Minutos",
+    "idioma": "es",
+    "categoria": "seguridad",
+    "fecha": "2026-12-31T12:33:57.000Z"
+  },
+  {
     "id": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
     "titulo": "Cambiar una palabra invierte el veredicto del detector de IA Pangram del 100 % de IA a 100 % humano",
     "resumen": "Sustituir Claude por Chrome cambió el veredicto; el CEO Max Spero asegura que habrá mejoras, aunque la herramienta sigue siendo opaca incluso para su propio equipo.",
